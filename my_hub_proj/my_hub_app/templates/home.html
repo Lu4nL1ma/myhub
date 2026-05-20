@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    
+    <style>
+        /* Faz o body ocupar a tela inteira e joga tudo pro centro */
+        body {
+            margin: 0;
+            display: flex;
+            justify-content: center; /* Alinha na horizontal */
+            align-items: center;     /* Alinha na vertical */
+            min-height: 100vh;       /* 100vh = 100% da altura da tela visual */
+            background-color: #f9f9f9; /* Um fundo leve só para destacar a tabela */
+        }
+
+        table, th, td {
+            border: 1px solid black; 
+            border-collapse: collapse; 
+        }
+
+        th, td {
+            padding: 8px; 
+            background-color: white; /* Garante que o fundo da tabela seja branco */
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Dia da Semana</th>
+                <th>Demanda</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Segunda-Feira</td>
+                <td>150</td>
+            </tr>
+            <tr>
+                <td>Terça-Feira</td>
+                <td>180</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
